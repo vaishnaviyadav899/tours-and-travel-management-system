@@ -7,3 +7,6 @@ Ranavare arpita hanumant
 #Tools used
 vs code
 python
+#Branching stratergy
+-main:stable code
+
