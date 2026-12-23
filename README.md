@@ -2,12 +2,14 @@
 This system provides an easy, efficient, and user-friendly platform for managing tours and travel activities online
 
 #Team members
-Yadav vaishnavi dattatray
-Yadav shubhangi mahadev
-Ranavare arpita hanumant
+1.Yadav vaishnavi dattatray
+2.Yadav shubhangi mahadev
+3.Ranavare arpita hanumant
+
 #Tools used
-vs code
-python
+1.vs code
+2.python
+
 #Branching stratergy
--main:stable code
+1.main:stable code
 
