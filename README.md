@@ -13,3 +13,12 @@ This system provides an easy, efficient, and user-friendly platform for managing
 # Branching stratergy
 1.main:stable code
 
+
+# stakeholder
+1.Admin = Manages user,tour packages and system
+2.Customer = search and book tour packages
+3.Travel agent = provide Tour information
+4.Tour guide = guides tourists
+5.Payment manager = manages customer payment &refund
+6.Hotel Manager = manages hotel reservation
+
